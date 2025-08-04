@@ -1,2 +1,9 @@
 *.pyc
 .DS_Store
+*.h5
+*.zip
+*.csv
+*.mp4
+*.avi
+*.jpg
+.ipynb_checkpoints/
